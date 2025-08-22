@@ -1,0 +1,2 @@
+# Infografia
+Trabajo grupal
